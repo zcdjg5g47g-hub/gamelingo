@@ -1,0 +1,14 @@
+{
+  "name": "gamelingo-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "GameLingo ElevenLabs WebSocket proxy server",
+  "main": "proxy.mjs",
+  "scripts": {
+    "start": "node proxy.mjs",
+    "dev": "node --watch proxy.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
